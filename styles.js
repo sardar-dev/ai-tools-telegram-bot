@@ -39,4 +39,24 @@ module.exports = [
     label: "elegant wedding editorial",
     example: "A romantic editorial portrait of a bride with soft loose waves and a delicate veil standing in a sunlit vineyard at golden hour, rows of grapevines stretching into a soft-focus background. Wearing an ivory lace gown with a plunging back, holding a bouquet of white ranunculus, gentle wind catching the veil, serene joyful expression, warm backlit glow, shot on 85mm f/1.2 lens, dreamy shallow depth of field, 8k resolution, fine-art wedding photography.",
   },
+  {
+    label: "desert dunes editorial",
+    example: "A cinematic fashion portrait of a woman with a sleek low ponytail standing atop a sweeping golden sand dune at sunrise, wind rippling her flowing terracotta linen dress and a long sheer scarf. Barefoot, one hand shielding her eyes, calm distant gaze, long soft shadows across the sand ripples, warm peach sky, shot on 85mm f/1.4 lens, shallow depth of field, 8k resolution, high-end travel editorial photography.",
+  },
+  {
+    label: "rainy neon night street",
+    example: "A moody cinematic portrait of a young man with wet dark hair under a clear umbrella on a rain-slicked Tokyo-style alley at night, pink and cyan neon signs reflecting in the puddles. Wearing a black technical trench coat and silver chain, steam rising from a street food stall behind him, intense direct gaze, raindrops catching the neon light, shot on 35mm f/1.4 lens, cinematic color grade, 8k resolution, Blade Runner-inspired street photography.",
+  },
+  {
+    label: "old library dark academia",
+    example: "A dark-academia portrait of a woman with a loose braid and round tortoiseshell glasses seated at a worn oak desk in a vast candlelit library, towering shelves of leather-bound books behind her. Wearing a deep green wool cardigan over a cream collared shirt, ink-stained fingers resting on an open journal, thoughtful half-smile, warm lamp glow with dust motes floating in a shaft of window light, shot on 50mm f/1.4 lens, 8k resolution, moody literary editorial aesthetic.",
+  },
+  {
+    label: "traditional festive celebration",
+    example: "A vibrant celebratory portrait of a young man with neatly styled hair in an embroidered ivory sherwani with gold thread detailing, standing in a courtyard strung with glowing marigold garlands and warm fairy lights at dusk. Holding a brass lantern, soft genuine smile, bokeh lights glowing behind him, warm festive atmosphere, shot on 85mm f/1.4 lens, rich saturated jewel tones, 8k resolution, cultural lifestyle editorial photography.",
+  },
+  {
+    label: "futuristic chrome cyberpunk",
+    example: "A futuristic fashion portrait of a woman with a sleek silver bob and glossy chrome eye accents standing in a minimalist white lab corridor lit by cold holographic panels. Wearing a structured iridescent bodysuit with translucent shoulder armor, one hand raised as a soft blue hologram swirls above her palm, cool confident stare, sharp rim lighting, shot on 35mm f/1.8 lens, 8k resolution, sleek sci-fi editorial aesthetic.",
+  },
 ];
